@@ -1,0 +1,4 @@
+name: HeathCare
+variables:
+  - name: baseUrl
+    value: http://localhost:5000/api/v1

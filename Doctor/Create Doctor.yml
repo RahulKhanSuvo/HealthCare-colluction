@@ -1,0 +1,37 @@
+info:
+  name: Create Doctor
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/user/create-doctor"
+  body:
+    type: json
+    data: |-
+      {
+          "password":"password123456",
+          "doctor":{
+              "name":"Rahul",
+              "email":"doctor1@gmail.com",
+              "contactNumber":"04144155445",
+              "address":"barguna",
+              "registrationNumber":"rkd155414545",
+              "experience":7,
+              "gender":"MALE",
+              "appointmentFee":1200,
+              "qualification":"MBBS",
+              "currentWorkingPlace":"Dhaka Mac",
+              "designation":"Urology"
+          },
+          "specialties": [
+          "019de64a-fc9c-7379-b4f7-e67a696dc28d"
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
